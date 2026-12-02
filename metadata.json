@@ -1,0 +1,6 @@
+{
+  "name": "Leonida VI: Vice City",
+  "description": "Lucia Caminos va Jason Duval bilan Leonida shtatining 6 ta hududida ochiq dunyo jangari va o'g'irlik sarguzasht o'yini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
